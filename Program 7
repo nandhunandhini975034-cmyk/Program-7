@@ -1,0 +1,27 @@
+class Animal {
+    void eat() {
+        System.out.println("Animal is eating.");
+    }
+}
+
+class Bat extends Animal {
+
+    // Overriding eat() method
+    void eat() {
+        System.out.println("Bat is eating insects.");
+    }
+
+    void fly() {
+        System.out.println("Bat is flying in the night.");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Bat obj = new Bat();
+
+        obj.eat();
+        obj.fly();
+    }
+}
